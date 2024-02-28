@@ -1,0 +1,5 @@
+![csweb01 csueastbay edu_~kp7597_Project1_createAccount html(iPhone 14 Pro Max)](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/2f87c0e7-ff12-46d1-83d6-5f7552497cad)
+![csweb01 csueastbay edu_~kp7597_Project1_p3 html(iPhone 14 Pro Max)](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/eb91a163-7d4b-467f-8fe7-393256391625)
+![csweb01 csueastbay edu_~kp7597_Project1_shop html(iPhone 14 Pro Max)](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/5b515c9f-9a36-42df-8e8b-aa9b8097f9f2)
+![csweb01 csueastbay edu_~kp7597_Project1_home html(iPhone 14 Pro Max)](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/cc9a11c0-3811-4e99-883c-f9b23a996194)
+![csweb01 csueastbay edu_~kp7597_Project1_Account html(iPhone 14 Pro Max)](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/1b2c9a33-5f24-4112-847f-418b1f129b3c)
