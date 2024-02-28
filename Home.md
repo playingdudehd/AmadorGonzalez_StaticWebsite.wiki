@@ -31,3 +31,34 @@ Thumbnail Styling:
 
 More Info and Introduction Styling:
 * Styles an introduction section with a white background.
+# Javascript
+validateForm Function:
+* Purpose:
+** Collects login information including username, password, and email.
+**  Allows for optional fields such as street, city, state, zip, email, and phone.
+**  Validates the form data.
+* Process:
+** Uses event.preventDefault() to prevent the default form submission behavior.
+** Retrieves values from the form fields.
+** Checks if the required fields (username, password, and email) are filled.
+** If filled, checks optional fields and displays an alert message with the form data.
+** Redirects to "shop.html" after successful submission.
+myFunction Function:
+* Purpose:
+**  Collects login information including username and password.
+**  Validates the form data.
+* Process:
+** Uses event.preventDefault() to prevent the default form submission behavior.
+** Retrieves values from the login form fields.
+** Checks if both username and password are filled.
+** Displays an alert message for successful login.
+** Redirects to "shop.html" after successful login.
+** myCart Function:
+* Purpose:
+** Collects information about items added to the shopping cart.
+** Calculates and displays the total based on quantity and price per item.
+** Process:
+** Uses event.preventDefault() to prevent the default form submission behavior.
+** Retrieves values from the quantity and price fields.
+** Calculates the total price by multiplying quantity and price per item.
+** Displays an alert message with the total items added, price per item, and total price.
