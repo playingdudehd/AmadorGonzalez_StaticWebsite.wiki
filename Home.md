@@ -66,7 +66,7 @@ myCart Function:
 ** Collects information about items added to the shopping cart.
 ** Calculates and displays the total based on quantity and price per item.
 
-** Process:
+* Process:
 ** Uses event.preventDefault() to prevent the default form submission behavior.
 ** Retrieves values from the quantity and price fields.
 ** Calculates the total price by multiplying quantity and price per item.
