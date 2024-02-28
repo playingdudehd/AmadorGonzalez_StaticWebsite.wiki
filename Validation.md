@@ -2,3 +2,4 @@
 ![Screenshot 2024-02-27 163516](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/6108489a-d24f-47d6-9dbc-0d80ea9c22f2)
 ![Screenshot 2024-02-27 163544](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/6e65bf44-1fce-4d1a-a178-c53359f8f185)
 ![Screenshot 2024-02-27 163610](https://github.com/playingdudehd/AmadorGonzalez_StaticWebsite/assets/98503379/7ae5d4f7-d7af-4285-afbf-ae77fd040e87)
+I had the validation set as an alert. The alert has three different outputs. The first is that the mandatory fields are required. The second is that the input on the mandatory is filled without the optional field. The last one is that everything was filled out. I also set the output to show the input of the user to show that the information was collected.
